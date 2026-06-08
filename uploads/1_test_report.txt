@@ -1,0 +1,22 @@
+﻿FINANCIAL RISK ANALYSIS REPORT
+
+Executive Summary:
+This report analyzes the financial risks associated with high debt ratios and their impact on corporate operations.
+
+Key Findings:
+1. Debt-to-Equity Ratio: The company's current debt-to-equity ratio of 2.5 is significantly above industry average of 1.8
+2. Interest Coverage: Interest coverage ratio of 2.1x indicates limited capacity to cover interest payments
+3. Cash Flow Risk: Operating cash flow has declined by 15% year-over-year
+
+Risk Assessment:
+- HIGH RISK: Refinancing risk due to tight credit markets
+- MEDIUM RISK: Operational profitability concerns
+- LOW RISK: Asset quality remains stable
+
+Recommendations:
+1. Reduce debt by 20% over next 24 months
+2. Improve operational efficiency to boost EBITDA
+3. Restructure long-term debt portfolio
+
+Conclusion:
+Immediate action required to address debt levels and improve financial stability.
