@@ -448,7 +448,7 @@ MIT License - See LICENSE file for details
 
 ## 👨‍💻 Contributors
 
-- **Author**: Amaan Khan
+- **Author**: Amaan Chauhan
 - **Project**: Financial Document Management with Semantic Analysis
 - **Version**: 1.0.0
 
